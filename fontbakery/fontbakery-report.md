@@ -201,14 +201,14 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ƴ, Ƴ</td>
-<td align="left">ff_Latn (Fulah) and ff_Latn (Fulah)</td>
+<td align="left">ff_Latn (Fulah), fuq_Latn (Central-Eastern Niger Fulfulde) and ff_Latn (Fulah)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ƙ, ƴ, ƙ, Ƴ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: ƴ, Ɓ, Ɗ, Ƴ, ƙ, Ƙ</td>
 <td align="left">ha_Latn (Hausa) and ha_Latn (Hausa)</td>
 </tr>
 <tr>
@@ -260,7 +260,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ҫ, ҫ, ҡ, ҙ, Ҙ, Ҡ</td>
+<td align="left">The following base characters are missing from the font: ҫ, Ҫ, ҡ, Ҡ, ҙ, Ҙ</td>
 <td align="left">ba_Cyrl (Bashkir)</td>
 </tr>
 <tr>
@@ -268,7 +268,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ӑ, Ӗ, ҫ, ӗ, Ӑ, Ҫ</td>
+<td align="left">The following base characters are missing from the font: Ӗ, ҫ, ӗ, Ӑ, ӑ, Ҫ</td>
 <td align="left">cv_Cyrl (Chuvash)</td>
 </tr>
 <tr>
@@ -277,14 +277,14 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: Ӏ, ӏ</td>
-<td align="left">kbd_Cyrl (Kabardian), ady_Cyrl (Adyghe), dar_Cyrl (Dargwa), lez_Cyrl (Lezghian) and inh_Cyrl (Ingush)</td>
+<td align="left">kbd_Cyrl (Kabardian), av_Cyrl (Avaric), dar_Cyrl (Dargwa) and inh_Cyrl (Ingush)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: кӏ, рхӏ, хӏ, чӏ, цӏ, гӏ, тӏ, пӏ</td>
+<td align="left">The following base characters are missing from the font: цӏ, пӏ, тӏ, кӏ, рхӏ, чӏ, гӏ, хӏ</td>
 <td align="left">ce_Cyrl (Chechen)</td>
 </tr>
 <tr>
@@ -300,14 +300,6 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ӏ, Ӏ</td>
-<td align="left">av_Cyrl (Avaric)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
 <td align="left">The following base characters are missing from the font: Ӝ, ӵ, ӝ</td>
 <td align="left">udm_Cyrl (Udmurt)</td>
 </tr>
@@ -316,7 +308,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ҥ, Ҥ</td>
+<td align="left">The following base characters are missing from the font: Ҥ, ҥ</td>
 <td align="left">chm_Cyrl (Mari)</td>
 </tr>
 <tr>
@@ -324,7 +316,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ҥ, ҕ</td>
+<td align="left">The following base characters are missing from the font: ҕ, ҥ</td>
 <td align="left">sah_Cyrl (Sakha)</td>
 </tr>
 <tr>
@@ -332,15 +324,23 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ, Ʋ</td>
-<td align="left">nwb_Latn (Nyabwa), ktj_Latn (Krumen, Plapo), sil_Latn (Sisaala, Tumulung), kvf_Latn (Kabalai), kyf_Latn (Kouya), any_Latn (Anyin), lor_Latn (Téén), kmy_Latn (Koma), las_Latn (Lama, Togo), bev_Latn (Bété, Daloa), kye_Latn (Krache), mos_Latn (Mossi) and sig_Latn (Paasaal)</td>
+<td align="left">The following base characters are missing from the font: ӏ, Ӏ</td>
+<td align="left">ady_Cyrl (Adyghe) and lez_Cyrl (Lezghian)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: nʸ, Nʸ, ʷ, tʸ, ʸ, ˀ, dʸ, Dʸ, Tʸ, ˁ</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ʋ</td>
+<td align="left">nwb_Latn (Nyabwa), ktj_Latn (Krumen, Plapo), gud_Latn (Dida, Yocoboué), lor_Latn (Téén), wob_Latn (Wè Northern), naw_Latn (Nawuri), nuv_Latn (Nuni, Northern), las_Latn (Lama, Togo), bev_Latn (Bété, Daloa), kye_Latn (Krache) and mos_Latn (Mossi)</td>
+</tr>
+<tr>
+<td align="left">Mandatory orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following base characters are missing from the font: Tʸ, Nʸ, Dʸ, nʸ, ˀ, ˁ, tʸ, ʷ, dʸ, ʸ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -380,7 +380,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ꞊, ꞉</td>
+<td align="left">The following base characters are missing from the font: ꞉, ꞊</td>
 <td align="left">buu_Latn (Budu)</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ƙ, Ƙ</td>
+<td align="left">The following base characters are missing from the font: Ƙ, ƙ, Ɓ, Ɗ</td>
 <td align="left">tal_Latn (Tal)</td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ƭ, Ɣ, Ƭ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɣ, Ɗ, Ƭ, ƭ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -408,7 +408,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ̀, Ɩ̂, Ʋ̀, Ʋ, Ʋ̂, Ɩ, Ɩ́, Ʋ́</td>
+<td align="left">The following base characters are missing from the font: Ʋ, Ɩ́, Ʋ̀, Ʋ̂, Ɩ, Ɩ̀, Ʋ́, Ɩ̂</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -512,7 +512,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ꞌ, Ɓ, Ꞌ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ꞌ, ꞌ, Ɗ</td>
 <td align="left">bcy_Latn (Bacama)</td>
 </tr>
 <tr>
@@ -521,14 +521,14 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
-<td align="left">cla_Latn (Ron), cky_Latn (Cakfem-Mushere), ttr_Latn (Tera), mzm_Latn (Mumuye), maf_Latn (Mafa), hig_Latn (Kamwe), gmm_Latn (Gbaya-Mbodomo), gqr_Latn (Gor), bwr_Latn (Bura-Pabir), gde_Latn (Gude), xed_Latn (Hdi), fuv_Latn (Nigerian Fulfulde), mua_Latn (Mundang), gby_Latn (Gbari), xuo_Latn (Kuo) and yay_Latn (Agwagwune)</td>
+<td align="left">cla_Latn (Ron), dbq_Latn (Daba), cky_Latn (Cakfem-Mushere), mzm_Latn (Mumuye), hig_Latn (Kamwe), bkc_Latn (Baka, Cameroon/Gabon), sur_Latn (Mwaghavul), yer_Latn (Tarok), enn_Latn (Engenni), gqr_Latn (Gor), mqb_Latn (Mbuko), bwr_Latn (Bura-Pabir), fuv_Latn (Nigerian Fulfulde), gby_Latn (Gbari) and yay_Latn (Agwagwune)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƙ, Ɓ, Ɗ, Ƙ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ƙ, Ɗ, ƙ</td>
 <td align="left">tan_Latn (Tangale)</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɦ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɦ, Ɓ</td>
 <td align="left">pym_Latn (Pyam)</td>
 </tr>
 <tr>
@@ -545,14 +545,14 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
-<td align="left">jgk_Latn (Gwak), dbq_Latn (Daba), meq_Latn (Merey), bys_Latn (Burak), bkc_Latn (Baka, Cameroon/Gabon), sur_Latn (Mwaghavul), yer_Latn (Tarok), enn_Latn (Engenni), mqb_Latn (Mbuko), pbi_Latn (Parkwa), muy_Latn (Muyang) and buc_Latn (Bushi)</td>
+<td align="left">jgk_Latn (Gwak), ttr_Latn (Tera), maf_Latn (Mafa), meq_Latn (Merey), bys_Latn (Burak), gmm_Latn (Gbaya-Mbodomo), gde_Latn (Gude), xed_Latn (Hdi), pbi_Latn (Parkwa), muy_Latn (Muyang), mua_Latn (Mundang), xuo_Latn (Kuo) and buc_Latn (Bushi)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ɠ, Ƴ, ƴ, Ɓ, Ɲ</td>
+<td align="left">The following base characters are missing from the font: Ɠ, Ƴ, ƴ, Ɗ, Ɲ, Ɓ</td>
 <td align="left">fuf_Latn (Pular)</td>
 </tr>
 <tr>
@@ -560,7 +560,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ̂, Ɩ, Ɩ́, Ɩ̀</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ɩ̀, Ɩ̂, Ɩ́</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -776,7 +776,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -1076,7 +1076,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ˮ, ˗</td>
+<td align="left">The following base characters are missing from the font: ˗, ˮ</td>
 <td align="left">ati_Latn (Attié)</td>
 </tr>
 <tr>
@@ -1092,7 +1092,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ƙ, Ɓ, ƙ</td>
+<td align="left">The following base characters are missing from the font: Ƙ, Ɗ, Ɓ, ƙ</td>
 <td align="left">ank_Latn (Goemai)</td>
 </tr>
 <tr>
@@ -1260,7 +1260,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: U᷆, O᷆, i᷆, i᷅, O᷅, I᷆, u᷆, o᷆, a᷅, e᷆, I᷅, u᷅, o᷅, U᷅, A᷅, E᷅, e᷅, E᷆, A᷆, a᷆</td>
+<td align="left">The following base characters are missing from the font: u᷆, I᷅, o᷅, U᷅, e᷅, U᷆, O᷆, A᷆, E᷆, i᷆, o᷆, a᷆, E᷅, O᷅, u᷅, e᷆, A᷅, I᷆, a᷅, i᷅</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -1272,7 +1272,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƙ, Ɗ, Ƴ, ƴ, Ƙ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ƙ, Ƴ, Ɗ, ƙ, ƴ, Ɓ</td>
 <td align="left">kai_Latn (Karekare)</td>
 </tr>
 <tr>
@@ -1281,7 +1281,7 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: Ꞌ, ꞌ</td>
-<td align="left">bdh_Latn (Baka, DRC/South Sudan) and bex_Latn (Jur Modo)</td>
+<td align="left">bdh_Latn (Baka, DRC/South Sudan), cdr_Latn (Kamuku), log_Latn (Logo), muh_Latn (Mündü), png_Latn (Pangu), acd_Latn (Gikyode), gng_Latn (Ngangam) and ndz_Latn (Ndogo)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -1450,6 +1450,14 @@ fontbakery version: 1.1.0
 <tr>
 <td align="left">The following base characters are missing from the font: Ɩ</td>
 <td align="left">wib_Latn (Toussian, Southern), fod_Latn (Foodo), keu_Latn (Akebu) and kdh_Latn (Tem)</td>
+</tr>
+<tr>
+<td align="left">Mandatory orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following base characters are missing from the font: Ʋ, Ɩ</td>
+<td align="left">sil_Latn (Sisaala, Tumulung), nko_Latn (Nkonya), kvf_Latn (Kabalai), kyf_Latn (Kouya), kus_Latn (Kusaal), any_Latn (Anyin), abi_Latn (Abidji), kmy_Latn (Koma), ade_Latn (Adele), ted_Latn (Krumen, Tepo) and sig_Latn (Paasaal)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -1752,7 +1760,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -1768,7 +1776,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƙ, Ɓ, ƙ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ, ƙ, Ƙ</td>
 <td align="left">ckl_Latn (Kibaku)</td>
 </tr>
 <tr>
@@ -1776,7 +1784,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ꞌ, Ꞌ</td>
+<td align="left">The following base characters are missing from the font: Ꞌ, ꞌ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -1968,7 +1976,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɲ, Ɠ, Ʋ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɠ, Ʋ, Ɗ, Ɲ</td>
 <td align="left">tod_Latn (Toma)</td>
 </tr>
 <tr>
@@ -2081,7 +2089,7 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: ꞌ, Ꞌ</td>
-<td align="left">bav_Latn (Vengo), did_Latn (Didinga), cdr_Latn (Kamuku), log_Latn (Logo), muh_Latn (Mündü), png_Latn (Pangu), acd_Latn (Gikyode), gng_Latn (Ngangam) and ndz_Latn (Ndogo)</td>
+<td align="left">bav_Latn (Vengo), did_Latn (Didinga) and bex_Latn (Jur Modo)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -2200,14 +2208,6 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ɩ</td>
-<td align="left">nko_Latn (Nkonya), gud_Latn (Dida, Yocoboué), kus_Latn (Kusaal), abi_Latn (Abidji), wob_Latn (Wè Northern), naw_Latn (Nawuri), nuv_Latn (Nuni, Northern), ade_Latn (Adele) and ted_Latn (Krumen, Tepo)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
 <td align="left">Shaper didn't attach acutecomb to u1EB9 when shaping the text 'ẹ́'</td>
 <td align="left"></td>
 </tr>
@@ -2248,7 +2248,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Kʷ, Gʷ, kʷ, gʷ, Ɣ</td>
+<td align="left">The following base characters are missing from the font: gʷ, Gʷ, kʷ, Kʷ, Ɣ</td>
 <td align="left">shi_Latn (Tachelhit (Latin))</td>
 </tr>
 <tr>
@@ -2256,7 +2256,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ⱳ, Ʋ, Ƴ, Ɩ̃, Ɓ, Ɩ, Ⱳ, Ʋ̃, ƴ</td>
+<td align="left">The following base characters are missing from the font: ⱳ, Ʋ, Ɓ, Ƴ, Ⱳ, ƴ, Ɩ, Ɩ̃, Ʋ̃</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -2304,7 +2304,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɣ, Ʋ, Ɩ</td>
+<td align="left">The following base characters are missing from the font: Ɣ, Ɩ, Ʋ</td>
 <td align="left">kbp_Latn (Kabiyé)</td>
 </tr>
 <tr>
@@ -2460,7 +2460,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƴ, Ʋ, Ʋ̃, ƴ, Ɓ, Ɩ̃, Ɩ</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ʋ, Ɓ, Ʋ̃, ƴ, Ƴ, Ɩ̃</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -2500,7 +2500,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ˗, ˮ, Ʋ, Ɩ</td>
+<td align="left">The following base characters are missing from the font: Ʋ, ˗, Ɩ, ˮ</td>
 <td align="left">yre_Latn (Yaouré)</td>
 </tr>
 <tr>
@@ -2660,7 +2660,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɲ, Ɠ</td>
+<td align="left">The following base characters are missing from the font: Ɲ, Ɠ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -2756,7 +2756,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3008,7 +3008,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɲ</td>
+<td align="left">The following base characters are missing from the font: Ɲ, Ɓ</td>
 <td align="left">bmq_Latn (Bomu)</td>
 </tr>
 <tr>
@@ -3016,7 +3016,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ƴ, Ɓ, ƴ, Ɩ</td>
+<td align="left">The following base characters are missing from the font: ƴ, Ƴ, Ɓ, Ɩ, Ʋ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3072,7 +3072,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: kʷ, Kʷ, Gʷ, Ɣ, gʷ</td>
+<td align="left">The following base characters are missing from the font: kʷ, Kʷ, Ɣ, Gʷ, gʷ</td>
 <td align="left">tzm_Latn (Central Atlas Tamazight)</td>
 </tr>
 <tr>
@@ -3088,7 +3088,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɲ</td>
+<td align="left">The following base characters are missing from the font: Ɲ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3316,8 +3316,8 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƴ, ƴ, Ɗ, Ɓ</td>
-<td align="left">fuh_Latn (Fulfulde, Western Niger)</td>
+<td align="left">The following base characters are missing from the font: Ƴ, Ɓ, Ɗ, ƴ</td>
+<td align="left">fuh_Latn (Fulfulde, Western Niger) and bsc_Latn (Bassari)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -3460,7 +3460,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɪ, Ɪ̃, Ꞷ̃, Ꞷ, ꞷ̃, ꞷ</td>
+<td align="left">The following base characters are missing from the font: ꞷ, Ꞷ, Ɪ, Ꞷ̃, ꞷ̃, Ɪ̃</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3484,7 +3484,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ꞌ, ꞌ, ƴ, Ɓ, Ƴ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ƴ, ƴ, Ɓ, Ꞌ, ꞌ, Ɗ</td>
 <td align="left">mfi_Latn (Wandala)</td>
 </tr>
 <tr>
@@ -3492,7 +3492,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ɩ</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ʋ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3516,7 +3516,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ̃́, Ɩ̃, Ʋ̃, Ɩ, Ʋ, Ɓ, Ʋ́, Ʋ̃́, Ɩ́</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɩ, Ʋ́, Ʋ, Ɩ̃, Ʋ̃́, Ʋ̃, Ɩ̃́, Ɩ́</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3912,15 +3912,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, ƴ, Ɓ, Ƴ</td>
-<td align="left">bsc_Latn (Bassari)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
-<td align="left">The following base characters are missing from the font: ꞋY, ꞌb, ꞌd, ꞋD, ꞌy, ꞋB, ꞋW, ꞌw</td>
+<td align="left">The following base characters are missing from the font: ꞋY, ꞋW, ꞌw, ꞋB, ꞋD, ꞌb, ꞌy, ꞌd</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -3992,7 +3984,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -4444,7 +4436,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ɩ, Ɣ</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ʋ, Ɣ</td>
 <td align="left">aha_Latn (Ahanta)</td>
 </tr>
 <tr>
@@ -4636,7 +4628,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -4804,14 +4796,6 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƴ, Ɓ, Ɗ, Ƴ</td>
-<td align="left">fuq_Latn (Central-Eastern Niger Fulfulde)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
 <td align="left">The following base characters are missing from the font: Ɽ</td>
 <td align="left">kib_Latn (Koalib)</td>
 </tr>
@@ -4821,14 +4805,14 @@ fontbakery version: 1.1.0
 </tr>
 <tr>
 <td align="left">The following base characters are missing from the font: Ɩ, Ɣ</td>
-<td align="left">kpo_Latn (Ikposo)</td>
+<td align="left">kpo_Latn (Ikposo) and dop_Latn (Lukpa)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɣ, Ƒ, Ʋ</td>
+<td align="left">The following base characters are missing from the font: Ƒ, Ʋ, Ɣ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -4884,7 +4868,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following mark characters are missing from the font: ᷄, ᷅</td>
+<td align="left">The following mark characters are missing from the font: ᷅, ᷄</td>
 <td align="left">kss_Latn (Southern Kisi)</td>
 </tr>
 <tr>
@@ -4980,8 +4964,8 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, ƙ, Ƙ, Ɗ</td>
-<td align="left">hia_Latn (Lamang)</td>
+<td align="left">The following base characters are missing from the font: ƙ, Ɓ, Ɗ, Ƙ</td>
+<td align="left">hia_Latn (Lamang) and pip_Latn (Pero)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -5012,7 +4996,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, Ɲ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɲ, Ɗ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -5108,15 +5092,15 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɲ, Ɩ, Ʋ</td>
-<td align="left">bbo_Latn (Northern Bobo Madaré)</td>
+<td align="left">The following base characters are missing from the font: Ʋ, Ɲ, Ɩ</td>
+<td align="left">bbo_Latn (Northern Bobo Madaré), nku_Latn (Kulango, Bouna) and bib_Latn (Bissa)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ꞌ, Ɗ, Ɓ, ꞌ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ꞌ, Ꞌ</td>
 <td align="left">tsw_Latn (Tsishingini)</td>
 </tr>
 <tr>
@@ -5124,7 +5108,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɑ, Ɑ̌, Ɑ̀, Ɑ̂</td>
+<td align="left">The following base characters are missing from the font: Ɑ̀, Ɑ, Ɑ̂, Ɑ̌</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -5440,7 +5424,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ꞌ, ƴ, ꞌ, Ɗ, Ɓ, Ƴ</td>
+<td align="left">The following base characters are missing from the font: Ƴ, ƴ, Ɓ, Ɗ, ꞌ, Ꞌ</td>
 <td align="left">ndv_Latn (Ndut)</td>
 </tr>
 <tr>
@@ -5448,8 +5432,8 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƙ, Ɗ, Ɓ, Ƙ</td>
-<td align="left">wji_Latn (Warji) and wja_Latn (Waja)</td>
+<td align="left">The following base characters are missing from the font: ƙ, Ƙ, Ɓ, Ɗ</td>
+<td align="left">wji_Latn (Warji)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -5680,7 +5664,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɣ, Ɓ, Ʋ</td>
+<td align="left">The following base characters are missing from the font: Ʋ, Ɣ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -5792,7 +5776,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ, Ɩ̃</td>
+<td align="left">The following base characters are missing from the font: Ɩ̃, Ɩ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -5832,8 +5816,8 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƴ, Ɓ, Ɗ, ƴ</td>
-<td align="left">snf_Latn (Noon) and tnr_Latn (Ménik)</td>
+<td align="left">The following base characters are missing from the font: Ƴ, Ɓ, ƴ, Ɗ</td>
+<td align="left">snf_Latn (Noon)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -5950,14 +5934,6 @@ fontbakery version: 1.1.0
 <tr>
 <td align="left">Shaper didn't attach u0304 to u1EE4 when shaping the text 'Ụ̄'</td>
 <td align="left">igb_Latn (Ebira)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ɩ, Ɲ</td>
-<td align="left">nku_Latn (Kulango, Bouna)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -6212,11 +6188,11 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: a᷆, o᷆, Ɓ, ɛ᷆, U᷇, Ɔ᷆, ɔ᷇, Ɔ᷇, e᷇, I᷇, O᷇, e᷆, E᷆, i᷇, o᷇, A᷆, A᷇, O᷆, E᷇, I᷆, u᷇, i᷆, ɔ᷆, a᷇, Ɛ᷆, ɛ᷇, u᷆, U᷆, Ɛ᷇</td>
+<td align="left">The following base characters are missing from the font: U᷇, E᷆, I᷆, A᷆, A᷇, i᷆, O᷇, ɛ᷇, o᷇, i᷇, o᷆, e᷆, Ɛ᷆, I᷇, E᷇, a᷇, ɔ᷇, Ɛ᷇, Ɓ, ɔ᷆, Ɔ᷆, O᷆, U᷆, e᷇, u᷇, a᷆, Ɔ᷇, ɛ᷆, u᷆</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following mark characters are missing from the font: ᷆, ᷇</td>
+<td align="left">The following mark characters are missing from the font: ᷇, ᷆</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -6304,7 +6280,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɑ́, Ɑ̌, Ɑ̄, Ɑ, Ɑ̀</td>
+<td align="left">The following base characters are missing from the font: Ɑ, Ɑ̀, Ɑ̌, Ɑ̄, Ɑ́</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -6440,7 +6416,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ɓ, ƴ, Ƴ</td>
+<td align="left">The following base characters are missing from the font: ƴ, Ƴ, Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -6456,7 +6432,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɲ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɲ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -6544,7 +6520,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ᵓ, ᶶ, ᵃ, ᵘ, ᵒ, ᶤ, ᵋ, ⁱ, ᵉ</td>
+<td align="left">The following base characters are missing from the font: ᵒ, ᶶ, ᵉ, ᵋ, ᵃ, ⁱ, ᶤ, ᵓ, ᵘ</td>
 <td align="left">teo_Latn (Teso)</td>
 </tr>
 <tr>
@@ -6640,7 +6616,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗy, Ɗ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɗy, Ɓ, Ɗ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -6820,7 +6796,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: t͟h, T͟H</td>
+<td align="left">The following base characters are missing from the font: T͟H, t͟h</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -7060,7 +7036,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƴ, Ƭ, Ɗ, ƭ, Ƈ, ƥ, Ɓ, ƴ, ƈ, Ƥ</td>
+<td align="left">The following base characters are missing from the font: ƭ, Ƥ, ƈ, ƴ, Ɓ, ƥ, Ƴ, Ɗ, Ƈ, Ƭ</td>
 <td align="left">srr_Latn (Serer)</td>
 </tr>
 <tr>
@@ -7124,7 +7100,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ˀ</td>
+<td align="left">The following base characters are missing from the font: ˀ, Ɓ, Ɗ</td>
 <td align="left">giz_Latn (Southern Giziga)</td>
 </tr>
 <tr>
@@ -7132,7 +7108,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƴ, Ƴ, Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, ƴ, Ɓ, Ƴ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -7336,7 +7312,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ̃́, ƴ, Ɲ, Ʋ́, Ɩ̀, Ɗ, Ɩ, Ʋ, Ʋ̀, Ⱳ, ⱳ, Ɓ, Ɩ̃̀, Ʋ̃, Ɩ́, Ɩ̃́, Ʋ̃̀, Ɩ̃, Ƴ</td>
+<td align="left">The following base characters are missing from the font: Ɩ́, Ʋ́, Ɩ, Ʋ, Ʋ̃́, Ɩ̃, ⱳ, ƴ, Ɩ̃̀, Ɩ̀, Ƴ, Ɗ, Ʋ̀, Ⱳ, Ʋ̃, Ʋ̃̀, Ɓ, Ɩ̃́, Ɲ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -7544,7 +7520,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɤ́, Ʋ̀, Ɤ̀, Ʋ̂, Ɤ̂, Ɩ́, Ʋ, Ɩ̀, Ʋ́, Ɤ, Ɩ, Ɩ̂</td>
+<td align="left">The following base characters are missing from the font: Ʋ́, Ɤ, Ɤ̂, Ʋ̂, Ʋ̀, Ɩ, Ɩ́, Ɩ̂, Ɤ̀, Ɩ̀, Ʋ, Ɤ́</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -7780,23 +7756,23 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƴ, Ɗ, Ɓ, ƴ</td>
-<td align="left">cae_Latn (Lehar)</td>
+<td align="left">The following base characters are missing from the font: Ɗ, ƴ, Ɓ, Ƴ</td>
+<td align="left">cae_Latn (Lehar) and sok_Latn (Sokoro)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ɓ, ƴ, Ƴ</td>
-<td align="left">fuc_Latn (Pulaar) and fub_Latn (Fulfulde, Adamawa)</td>
+<td align="left">The following base characters are missing from the font: Ƴ, ƴ, Ɓ, Ɗ</td>
+<td align="left">fuc_Latn (Pulaar)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, ƴ, Ƴ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: ƴ, Ƴ, Ɗ, Ɓ</td>
 <td align="left">fue_Latn (Fulfulde, Borgu)</td>
 </tr>
 <tr>
@@ -7804,7 +7780,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ, Ɩ́</td>
+<td align="left">The following base characters are missing from the font: Ɩ́, Ɩ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -7852,7 +7828,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ꞌ, Ꞌ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ꞌ, Ɗ, ꞌ</td>
 <td align="left">kdl_Latn (Tsikimba)</td>
 </tr>
 <tr>
@@ -7860,7 +7836,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ꞌ, Ɗ, Ꞌ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, ꞌ, Ꞌ, Ɗ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -8004,7 +7980,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ʋ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, Ʋ</td>
 <td align="left">bcn_Latn (Bali)</td>
 </tr>
 <tr>
@@ -8272,15 +8248,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ƴ, Ɗ, ƴ, Ɓ</td>
-<td align="left">sok_Latn (Sokoro)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ɩ</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ʋ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -8372,7 +8340,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƙ, Ɲ, Ʝ, Ɓ, Ɗ, Ƙ</td>
+<td align="left">The following base characters are missing from the font: Ɲ, Ɓ, Ɗ, Ʝ, ƙ, Ƙ</td>
 <td align="left">ikx_Latn (Ik)</td>
 </tr>
 <tr>
@@ -8380,7 +8348,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, ƴ, Ɓ, Ɲ, Ƴ</td>
+<td align="left">The following base characters are missing from the font: Ɲ, Ɓ, Ɗ, Ƴ, ƴ</td>
 <td align="left">ffm_Latn (Maasina Fulfulde)</td>
 </tr>
 <tr>
@@ -8388,7 +8356,15 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɩ́, Ɩ, Ɩ̌, Ɲ, Ʋ́, Ɩ̂, Ʋ, Ɩ̃, Ʋ̂, Ʋ̃, Ʋ̃́, Ɩ̃̂, Ɩ̃́</td>
+<td align="left">The following base characters are missing from the font: Ɓ, ƴ, Ƴ, Ɗ</td>
+<td align="left">fub_Latn (Fulfulde, Adamawa)</td>
+</tr>
+<tr>
+<td align="left">Mandatory orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following base characters are missing from the font: Ɩ, Ɲ, Ɩ̃́, Ɩ̃, Ɩ̌, Ʋ̂, Ʋ́, Ɩ̃̂, Ʋ̃́, Ʋ̃, Ɩ̂, Ɩ́, Ʋ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -8580,7 +8556,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, ƴ, Ƴ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, ƴ, Ɗ, Ƴ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -8668,7 +8644,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ꞋB, ꞌb, ꞌj, ꞌd, ꞌng, ꞋJ, ꞋNG, ꞋD</td>
+<td align="left">The following base characters are missing from the font: ꞋB, ꞋJ, ꞌd, ꞌb, ꞋD, ꞌj, ꞌng, ꞋNG</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -8826,14 +8802,6 @@ fontbakery version: 1.1.0
 <tr>
 <td align="left">Shaper didn't attach u030C to u0244 when shaping the text 'Ʉ̌'</td>
 <td align="left">bbj_Latn (Ghomala)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
-<td align="left">The following base characters are missing from the font: Ɩ, Ɲ, Ʋ</td>
-<td align="left">bib_Latn (Bissa)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -9026,14 +8994,6 @@ fontbakery version: 1.1.0
 <tr>
 <td align="left">Shaper didn't attach u030C to Utilde when shaping the text 'Ũ̌'</td>
 <td align="left">bsq_Latn (Bassa (Latin))</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
-<td align="left">The following base characters are missing from the font: Ɣ, Ɩ</td>
-<td align="left">dop_Latn (Lukpa)</td>
 </tr>
 <tr>
 <td align="left">Mandatory orthography codepoints:</td>
@@ -9436,7 +9396,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ̂, Ɩ̀, Ʋ́, Ɩ, Ɩ̌, Ɩ́, Ʋ, Ɩ̂, Ʋ̀, Ʋ̌</td>
+<td align="left">The following base characters are missing from the font: Ʋ́, Ʋ, Ɩ, Ɩ́, Ʋ̀, Ʋ̌, Ɩ̂, Ʋ̂, Ɩ̀, Ɩ̌</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -9572,7 +9532,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɥ́, Ɥ̂, Ɥ̃̀, Ɗ, Ɥ, Ɥ̃́, Ɥ̀, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɥ̀, Ɥ, Ɓ, Ɥ̃́, Ɥ̂, Ɥ̃̀, Ɗ, Ɥ́</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -9820,7 +9780,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɤ̂, Ɯ̂, Ɤ, Ɤ̏, Ɯ, Ɤ́, Ɤ̋, Ɤ̀, Ɯ́, Ɯ̀, Ɤ̄, Ɯ̏, Ɯ̄, Ɯ̋</td>
+<td align="left">The following base characters are missing from the font: Ɯ̀, Ɤ, Ɯ́, Ɤ́, Ɤ̏, Ɤ̀, Ɯ̄, Ɤ̋, Ɤ̄, Ɯ̋, Ɯ̏, Ɤ̂, Ɯ̂, Ɯ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -10232,7 +10192,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƴ, Ƴ, Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ƴ, ƴ, Ɓ</td>
 <td align="left">sav_Latn (Saafi-Saafi)</td>
 </tr>
 <tr>
@@ -10712,7 +10672,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ʋ́, Ɩ́, Ɩ</td>
+<td align="left">The following base characters are missing from the font: Ɩ, Ɩ́, Ʋ́, Ʋ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -10788,7 +10748,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ, ƴ, Ƴ, Ɲ</td>
+<td align="left">The following base characters are missing from the font: ƴ, Ɗ, Ɓ, Ƴ, Ɲ</td>
 <td align="left">bsc_Latn_GN (Guinean Bassari)</td>
 </tr>
 <tr>
@@ -11088,7 +11048,15 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, ƴ, Ƴ, Ɓ</td>
+<td align="left">tnr_Latn (Ménik)</td>
+</tr>
+<tr>
+<td align="left">Mandatory orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -11240,7 +11208,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: Ɗ, Ɓ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -11384,7 +11352,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: ƙ, Ƙ, Ɓ, Ɗ</td>
+<td align="left">The following base characters are missing from the font: ƙ, Ƙ, Ɗ, Ɓ</td>
 <td align="left">anc_Latn (Ngas)</td>
 </tr>
 <tr>
@@ -11392,15 +11360,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ɓ, Ƙ, ƙ</td>
-<td align="left">pip_Latn (Pero)</td>
-</tr>
-<tr>
-<td align="left">Mandatory orthography codepoints:</td>
-<td align="left"></td>
-</tr>
-<tr>
-<td align="left">The following base characters are missing from the font: Ɲ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɲ</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -11796,6 +11756,14 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
+<td align="left">The following base characters are missing from the font: Ɓ, ƙ, Ɗ, Ƙ</td>
+<td align="left">wja_Latn (Waja)</td>
+</tr>
+<tr>
+<td align="left">Mandatory orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
 <td align="left">The following base characters are missing from the font: Ɓ, Ɗ</td>
 <td align="left"></td>
 </tr>
@@ -11820,7 +11788,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ʋ, Ɩ, Ɩ́, Ɩ̃, Ʋ́, Ʋ̃, Ɓ, Ɩ̃́, Ʋ̃́</td>
+<td align="left">The following base characters are missing from the font: Ʋ, Ɩ́, Ɩ, Ɩ̃, Ɓ, Ʋ̃, Ʋ̃́, Ʋ́, Ɩ̃́</td>
 <td align="left"></td>
 </tr>
 <tr>
@@ -12044,7 +12012,7 @@ fontbakery version: 1.1.0
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">The following base characters are missing from the font: Ɗ, Ɦ, Ɓ</td>
+<td align="left">The following base characters are missing from the font: Ɓ, Ɦ, Ɗ</td>
 <td align="left">mcn_Latn (Masana)</td>
 </tr>
 </tbody>
@@ -15654,7 +15622,7 @@ tonos (U+0384)</p>
 * ⚠️ **WARN** <p>The most common width is 1000 among a set of 36 math glyphs.
 The following math glyphs have a different width, though:</p>
 <p>Width = 500:
-plusminus, similar, minus, greater, plus, multiply, equal, approxequal, divide, logicalnot, u2213, less</p>
+greater, plusminus, similar, u2213, equal, approxequal, multiply, less, minus, plus, logicalnot, divide</p>
  [code: width-outliers]
 
 
@@ -15757,22 +15725,22 @@ subset declarations to METADATA.pb, or by editing the glyphset
 definitions.</p>
 <ul>
 <li>U+02CD MODIFIER LETTER LOW MACRON: try adding lisu</li>
-<li>U+02D8 BREVE: try adding one of: yi, canadian-aboriginal</li>
-<li>U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal</li>
-<li>U+02DB OGONEK: try adding one of: yi, canadian-aboriginal</li>
-<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math</li>
+<li>U+02D8 BREVE: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02DB OGONEK: try adding one of: canadian-aboriginal, yi</li>
+<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: coptic, math, cherokee, tifinagh</li>
 <li>U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic</li>
-<li>U+0307 COMBINING DOT ABOVE: try adding one of: coptic, canadian-aboriginal, todhri, duployan, tifinagh, hebrew, math, syriac, old-permic, malayalam, tai-le</li>
-<li>U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac</li>
+<li>U+0307 COMBINING DOT ABOVE: try adding one of: canadian-aboriginal, coptic, hebrew, math, tai-le, syriac, tifinagh, malayalam, duployan, todhri, old-permic</li>
+<li>U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan</li>
 <li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee, osage</li>
-<li>U+030C COMBINING CARON: try adding one of: cherokee, tai-le</li>
+<li>U+030C COMBINING CARON: try adding one of: tai-le, cherokee</li>
 <li>U+030D COMBINING VERTICAL LINE ABOVE: try adding sunuwar</li>
 <li>U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: try adding ethiopic</li>
 <li>U+030F COMBINING DOUBLE GRAVE ACCENT: not included in any glyphset definition</li>
 <li>U+0311 COMBINING INVERTED BREVE: try adding one of: coptic, todhri</li>
 <li>U+0312 COMBINING TURNED COMMA ABOVE: try adding math</li>
-<li>U+0313 COMBINING COMMA ABOVE: try adding one of: old-permic, todhri</li>
-<li>U+0324 COMBINING DIAERESIS BELOW: try adding one of: duployan, syriac, cherokee</li>
+<li>U+0313 COMBINING COMMA ABOVE: try adding one of: todhri, old-permic</li>
+<li>U+0324 COMBINING DIAERESIS BELOW: try adding one of: syriac, cherokee, duployan</li>
 <li>U+0325 COMBINING RING BELOW: try adding syriac</li>
 <li>U+0326 COMBINING COMMA BELOW: try adding math</li>
 <li>U+0327 COMBINING CEDILLA: try adding math</li>
@@ -15781,11 +15749,11 @@ definitions.</p>
 <li>U+032D COMBINING CIRCUMFLEX ACCENT BELOW: try adding one of: syriac, sunuwar</li>
 <li>U+032E COMBINING BREVE BELOW: try adding syriac</li>
 <li>U+032F COMBINING INVERTED BREVE BELOW: try adding math</li>
-<li>U+0330 COMBINING TILDE BELOW: try adding one of: syriac, cherokee, math</li>
-<li>U+0331 COMBINING MACRON BELOW: try adding one of: caucasian-albanian, cherokee, thai, tifinagh, syriac, sunuwar, gothic</li>
+<li>U+0330 COMBINING TILDE BELOW: try adding one of: syriac, math, cherokee</li>
+<li>U+0331 COMBINING MACRON BELOW: try adding one of: caucasian-albanian, syriac, sunuwar, cherokee, tifinagh, thai, gothic</li>
 <li>U+0332 COMBINING LOW LINE: try adding math</li>
 <li>U+0337 COMBINING SHORT SOLIDUS OVERLAY: not included in any glyphset definition</li>
-<li>U+2010 HYPHEN: try adding one of: lisu, sundanese, coptic, cham, armenian, kaithi, hebrew, kharoshthi, sora-sompeng, arabic, kayah-li, yi, syloti-nagri</li>
+<li>U+2010 HYPHEN: try adding one of: arabic, coptic, hebrew, kharoshthi, cham, lisu, sundanese, yi, sora-sompeng, kayah-li, armenian, kaithi, syloti-nagri</li>
 <li>U+2012 FIGURE DASH: not included in any glyphset definition</li>
 <li>U+2015 HORIZONTAL BAR: try adding adlam</li>
 <li>U+2016 DOUBLE VERTICAL LINE: try adding math</li>
@@ -15805,7 +15773,7 @@ definitions.</p>
 <li>U+2047 DOUBLE QUESTION MARK: try adding math</li>
 <li>U+2048 QUESTION EXCLAMATION MARK: try adding mongolian</li>
 <li>U+2049 EXCLAMATION QUESTION MARK: try adding mongolian</li>
-<li>U+205D TRICOLON: try adding one of: meroitic-hieroglyphs, old-hungarian, meroitic, carian</li>
+<li>U+205D TRICOLON: try adding one of: meroitic-hieroglyphs, carian, meroitic, old-hungarian</li>
 <li>U+2070 SUPERSCRIPT ZERO: try adding math</li>
 <li>U+2074 SUPERSCRIPT FOUR: try adding math</li>
 <li>U+2075 SUPERSCRIPT FIVE: try adding math</li>
@@ -15922,7 +15890,7 @@ definitions.</p>
 <li>U+220F N-ARY PRODUCT: try adding math</li>
 <li>U+2211 N-ARY SUMMATION: try adding math</li>
 <li>U+2213 MINUS-OR-PLUS SIGN: try adding math</li>
-<li>U+2219 BULLET OPERATOR: try adding one of: yi, tai-tham, symbols, math</li>
+<li>U+2219 BULLET OPERATOR: try adding one of: symbols, math, tai-tham, yi</li>
 <li>U+221A SQUARE ROOT: try adding math</li>
 <li>U+221D PROPORTIONAL TO: try adding math</li>
 <li>U+221E INFINITY: try adding math</li>
@@ -16032,26 +16000,26 @@ definitions.</p>
 <li>U+2424 SYMBOL FOR NEWLINE: try adding symbols</li>
 <li>U+2425 SYMBOL FOR DELETE FORM TWO: try adding symbols</li>
 <li>U+2426 SYMBOL FOR SUBSTITUTE FORM TWO: try adding symbols</li>
-<li>U+2460 CIRCLED DIGIT ONE: try adding one of: mongolian, yi, symbols</li>
-<li>U+2461 CIRCLED DIGIT TWO: try adding one of: mongolian, yi, symbols</li>
-<li>U+2462 CIRCLED DIGIT THREE: try adding one of: mongolian, yi, symbols</li>
-<li>U+2463 CIRCLED DIGIT FOUR: try adding one of: mongolian, yi, symbols</li>
-<li>U+2464 CIRCLED DIGIT FIVE: try adding one of: mongolian, yi, symbols</li>
-<li>U+2465 CIRCLED DIGIT SIX: try adding one of: mongolian, yi, symbols</li>
-<li>U+2466 CIRCLED DIGIT SEVEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+2467 CIRCLED DIGIT EIGHT: try adding one of: mongolian, yi, symbols</li>
-<li>U+2468 CIRCLED DIGIT NINE: try adding one of: mongolian, yi, symbols</li>
-<li>U+2469 CIRCLED NUMBER TEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+246A CIRCLED NUMBER ELEVEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+246B CIRCLED NUMBER TWELVE: try adding one of: mongolian, yi, symbols</li>
-<li>U+246C CIRCLED NUMBER THIRTEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+246D CIRCLED NUMBER FOURTEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+246E CIRCLED NUMBER FIFTEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+246F CIRCLED NUMBER SIXTEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+2470 CIRCLED NUMBER SEVENTEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+2471 CIRCLED NUMBER EIGHTEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+2472 CIRCLED NUMBER NINETEEN: try adding one of: mongolian, yi, symbols</li>
-<li>U+2473 CIRCLED NUMBER TWENTY: try adding one of: mongolian, yi, symbols</li>
+<li>U+2460 CIRCLED DIGIT ONE: try adding one of: symbols, mongolian, yi</li>
+<li>U+2461 CIRCLED DIGIT TWO: try adding one of: symbols, mongolian, yi</li>
+<li>U+2462 CIRCLED DIGIT THREE: try adding one of: symbols, mongolian, yi</li>
+<li>U+2463 CIRCLED DIGIT FOUR: try adding one of: symbols, mongolian, yi</li>
+<li>U+2464 CIRCLED DIGIT FIVE: try adding one of: symbols, mongolian, yi</li>
+<li>U+2465 CIRCLED DIGIT SIX: try adding one of: symbols, mongolian, yi</li>
+<li>U+2466 CIRCLED DIGIT SEVEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+2467 CIRCLED DIGIT EIGHT: try adding one of: symbols, mongolian, yi</li>
+<li>U+2468 CIRCLED DIGIT NINE: try adding one of: symbols, mongolian, yi</li>
+<li>U+2469 CIRCLED NUMBER TEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+246A CIRCLED NUMBER ELEVEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+246B CIRCLED NUMBER TWELVE: try adding one of: symbols, mongolian, yi</li>
+<li>U+246C CIRCLED NUMBER THIRTEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+246D CIRCLED NUMBER FOURTEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+246E CIRCLED NUMBER FIFTEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+246F CIRCLED NUMBER SIXTEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+2470 CIRCLED NUMBER SEVENTEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+2471 CIRCLED NUMBER EIGHTEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+2472 CIRCLED NUMBER NINETEEN: try adding one of: symbols, mongolian, yi</li>
+<li>U+2473 CIRCLED NUMBER TWENTY: try adding one of: symbols, mongolian, yi</li>
 <li>U+2474 PARENTHESIZED DIGIT ONE: try adding one of: symbols, math</li>
 <li>U+2475 PARENTHESIZED DIGIT TWO: try adding one of: symbols, math</li>
 <li>U+2476 PARENTHESIZED DIGIT THREE: try adding symbols</li>
@@ -16239,9 +16207,9 @@ definitions.</p>
 <li>U+266A EIGHTH NOTE: try adding one of: symbols, music</li>
 <li>U+266B BEAMED EIGHTH NOTES: try adding one of: symbols, music</li>
 <li>U+266C BEAMED SIXTEENTH NOTES: try adding one of: symbols, music</li>
-<li>U+266D MUSIC FLAT SIGN: try adding one of: music, symbols, math</li>
-<li>U+266E MUSIC NATURAL SIGN: try adding one of: music, symbols, math</li>
-<li>U+266F MUSIC SHARP SIGN: try adding one of: music, symbols, math</li>
+<li>U+266D MUSIC FLAT SIGN: try adding one of: symbols, math, music</li>
+<li>U+266E MUSIC NATURAL SIGN: try adding one of: symbols, math, music</li>
+<li>U+266F MUSIC SHARP SIGN: try adding one of: symbols, math, music</li>
 <li>U+2713 CHECK MARK: try adding symbols</li>
 <li>U+2717 BALLOT X: try adding symbols</li>
 <li>U+2776 DINGBAT NEGATIVE CIRCLED DIGIT ONE: try adding symbols</li>
@@ -22726,7 +22694,7 @@ definitions.</p>
 
 * u696F (U+696F): L&lt;&lt;642.0,448.0&gt;--&lt;642.0,430.0&gt;&gt;/L&lt;&lt;642.0,430.0&gt;--&lt;651.0,520.0&gt;&gt; = 5.710593137499633
 
-* u6975 (U+6975): L&lt;&lt;349.0,24.0&gt;--&lt;602.0,24.0&gt;&gt;/L&lt;&lt;602.0,24.0&gt;--&lt;489.0,42.0&gt;&gt; = 9.050721677183743
+* u6975 (U+6975): L&lt;&lt;349.0,24.0&gt;--&lt;616.0,24.0&gt;&gt;/L&lt;&lt;616.0,24.0&gt;--&lt;507.0,42.0&gt;&gt; = 9.377060694304339
 
 * u6981 (U+6981): L&lt;&lt;810.0,567.0&gt;--&lt;810.0,553.0&gt;&gt;/L&lt;&lt;810.0,553.0&gt;--&lt;818.0,648.0&gt;&gt; = 4.813550893706515
 
@@ -22972,8 +22940,6 @@ definitions.</p>
 
 * u7231 (U+7231): L&lt;&lt;553.0,546.0&gt;--&lt;548.0,545.0&gt;&gt;/L&lt;&lt;548.0,545.0&gt;--&lt;675.0,545.0&gt;&gt; = 11.309932474020195
 
-* u7258 (U+7258): L&lt;&lt;551.0,473.0&gt;--&lt;549.0,485.0&gt;&gt;/L&lt;&lt;549.0,485.0&gt;--&lt;549.0,462.0&gt;&gt; = 9.462322208025613
-
 * u72CD (U+72CD): L&lt;&lt;484.0,-24.0&gt;--&lt;484.0,401.0&gt;&gt;/L&lt;&lt;484.0,401.0&gt;--&lt;477.0,356.0&gt;&gt; = 8.84181456019167
 
 * u7374 (U+7374): L&lt;&lt;796.0,520.0&gt;--&lt;796.0,517.0&gt;&gt;/L&lt;&lt;796.0,517.0&gt;--&lt;803.0,574.0&gt;&gt; = 7.001267557495299
@@ -23084,8 +23050,6 @@ definitions.</p>
 
 * u7BF3 (U+7BF3): L&lt;&lt;139.0,546.0&gt;--&lt;151.0,546.0&gt;&gt;/L&lt;&lt;151.0,546.0&gt;--&lt;66.0,559.0&gt;&gt; = 8.69550287742474
 
-* u7C3E (U+7C3E): L&lt;&lt;275.0,446.0&gt;--&lt;522.0,508.0&gt;&gt;/L&lt;&lt;522.0,508.0&gt;--&lt;219.0,508.0&gt;&gt; = 14.09081086048848
-
 * u7C63 (U+7C63): L&lt;&lt;106.0,609.0&gt;--&lt;129.0,609.0&gt;&gt;/L&lt;&lt;129.0,609.0&gt;--&lt;70.0,621.0&gt;&gt; = 11.496563017585768
 
 * u7CB1 (U+7CB1): L&lt;&lt;536.0,199.0&gt;--&lt;694.0,199.0&gt;&gt;/L&lt;&lt;694.0,199.0&gt;--&lt;610.0,214.0&gt;&gt; = 10.124671655397806
@@ -23193,8 +23157,6 @@ definitions.</p>
 * u856B (U+856B): L&lt;&lt;261.0,562.0&gt;--&lt;300.0,571.0&gt;&gt;/L&lt;&lt;300.0,571.0&gt;--&lt;95.0,571.0&gt;&gt; = 12.994616791916512
 
 * u856B (U+856B): L&lt;&lt;383.0,496.0&gt;--&lt;370.0,493.0&gt;&gt;/L&lt;&lt;370.0,493.0&gt;--&lt;624.0,493.0&gt;&gt; = 12.994616791916512
-
-* u85A9 (U+85A9): L&lt;&lt;537.0,383.0&gt;--&lt;817.0,383.0&gt;&gt;/L&lt;&lt;817.0,383.0&gt;--&lt;651.0,424.0&gt;&gt; = 13.873702685485217
 
 * u85D0 (U+85D0): L&lt;&lt;246.0,330.0&gt;--&lt;323.0,371.0&gt;&gt;/L&lt;&lt;323.0,371.0&gt;--&lt;286.0,360.0&gt;&gt; = 11.476780515827171
 
@@ -23538,8 +23500,6 @@ definitions.</p>
 
 * u995C (U+995C): L&lt;&lt;898.0,43.0&gt;--&lt;750.0,35.0&gt;&gt;/L&lt;&lt;750.0,35.0&gt;--&lt;909.0,7.0&gt;&gt; = 13.081479633930671
 
-* u9962 (U+9962): L&lt;&lt;708.0,101.0&gt;--&lt;886.0,137.0&gt;&gt;/L&lt;&lt;886.0,137.0&gt;--&lt;663.0,137.0&gt;&gt; = 11.433681265426657
-
 * u99A8 (U+99A8): L&lt;&lt;555.0,169.0&gt;--&lt;721.0,169.0&gt;&gt;/L&lt;&lt;721.0,169.0&gt;--&lt;555.0,211.0&gt;&gt; = 14.198554023863164
 
 * u99A8 (U+99A8): L&lt;&lt;80.0,171.0&gt;--&lt;300.0,225.0&gt;&gt;/L&lt;&lt;300.0,225.0&gt;--&lt;58.0,225.0&gt;&gt; = 13.790866897360976
@@ -23568,6 +23528,8 @@ definitions.</p>
 
 * u9AD1 (U+9AD1): L&lt;&lt;533.0,137.0&gt;--&lt;533.0,274.0&gt;&gt;/L&lt;&lt;533.0,274.0&gt;--&lt;517.0,199.0&gt;&gt; = 12.042575142884978
 
+* u9AD4 (U+9AD4): L&lt;&lt;590.0,115.0&gt;--&lt;642.0,123.0&gt;&gt;/L&lt;&lt;642.0,123.0&gt;--&lt;590.0,123.0&gt;&gt; = 8.746162262555211
+
 * u9AD4 (U+9AD4): L&lt;&lt;672.0,29.0&gt;--&lt;639.0,24.0&gt;&gt;/L&lt;&lt;639.0,24.0&gt;--&lt;720.0,24.0&gt;&gt; = 8.615648184164108
 
 * u9AD4 (U+9AD4): L&lt;&lt;793.0,123.0&gt;--&lt;770.0,123.0&gt;&gt;/L&lt;&lt;770.0,123.0&gt;--&lt;793.0,118.0&gt;&gt; = 12.2647737278924
@@ -23580,7 +23542,7 @@ definitions.</p>
 
 * u9B1F (U+9B1F): L&lt;&lt;879.0,60.0&gt;--&lt;663.0,42.0&gt;&gt;/L&lt;&lt;663.0,42.0&gt;--&lt;925.0,-2.0&gt;&gt; = 14.29687448075618
 
-* u9B22 (U+9B22): L&lt;&lt;755.0,271.0&gt;--&lt;464.0,238.0&gt;&gt;/L&lt;&lt;464.0,238.0&gt;--&lt;816.0,238.0&gt;&gt; = 6.469819985173205
+* u9B22 (U+9B22): L&lt;&lt;801.0,276.0&gt;--&lt;464.0,238.0&gt;&gt;/L&lt;&lt;464.0,238.0&gt;--&lt;816.0,238.0&gt;&gt; = 6.433476879231651
 
 * u9B23 (U+9B23): L&lt;&lt;371.0,237.0&gt;--&lt;602.0,237.0&gt;&gt;/L&lt;&lt;602.0,237.0&gt;--&lt;486.0,262.0&gt;&gt; = 12.16220351968183
 
@@ -24566,8 +24528,6 @@ definitions.</p>
 
 * u8AFC (U+8AFC): L&lt;&lt;761.0,153.0&gt;--&lt;558.0,154.0&gt;&gt;
 
-* u8B04 (U+8B04): L&lt;&lt;618.0,550.0&gt;--&lt;754.0,551.0&gt;&gt;
-
 * u8B4C (U+8B4C): L&lt;&lt;455.0,233.0&gt;--&lt;782.0,232.0&gt;&gt;
 
 * u8B66 (U+8B66): L&lt;&lt;291.0,464.0&gt;--&lt;413.0,463.0&gt;&gt;
@@ -24700,8 +24660,6 @@ definitions.</p>
 
 * u97C8 (U+97C8): L&lt;&lt;67.0,95.0&gt;--&lt;233.0,94.0&gt;&gt;
 
-* u97DE (U+97DE): L&lt;&lt;797.0,476.0&gt;--&lt;798.0,736.0&gt;&gt;
-
 * u98A8 (U+98A8): L&lt;&lt;237.0,782.0&gt;--&lt;863.0,784.0&gt;&gt;
 
 * u98A8 (U+98A8): L&lt;&lt;769.0,736.0&gt;--&lt;235.0,734.0&gt;&gt;
@@ -24815,10 +24773,6 @@ definitions.</p>
 * u98D9 (U+98D9): L&lt;&lt;821.0,736.0&gt;--&lt;541.0,734.0&gt;&gt;
 
 * u98DA (U+98DA): L&lt;&lt;166.0,782.0&gt;--&lt;476.0,784.0&gt;&gt;
-
-* u994B (U+994B): L&lt;&lt;225.0,47.0&gt;--&lt;431.0,46.0&gt;&gt;
-
-* u994B (U+994B): L&lt;&lt;431.0,-2.0&gt;--&lt;225.0,-1.0&gt;&gt;
 
 * u99B3 (U+99B3): L&lt;&lt;111.0,228.0&gt;--&lt;110.0,723.0&gt;&gt;
 
@@ -24988,7 +24942,7 @@ definitions.</p>
 
 * u9AD1 (U+9AD1): L&lt;&lt;356.0,736.0&gt;--&lt;215.0,735.0&gt;&gt;
 
-* u9AD2 (U+9AD2): L&lt;&lt;356.0,735.0&gt;--&lt;215.0,736.0&gt;&gt;
+* u9AD2 (U+9AD2): L&lt;&lt;356.0,736.0&gt;--&lt;215.0,735.0&gt;&gt;
 
 * u9AD2 (U+9AD2): L&lt;&lt;582.0,491.0&gt;--&lt;710.0,492.0&gt;&gt;
 
@@ -24997,6 +24951,10 @@ definitions.</p>
 * u9AEA (U+9AEA): L&lt;&lt;332.0,174.0&gt;--&lt;845.0,171.0&gt;&gt;
 
 * u9AEA (U+9AEA): L&lt;&lt;655.0,125.0&gt;--&lt;295.0,126.0&gt;&gt;
+
+* u9AEE (U+9AEE): L&lt;&lt;327.0,174.0&gt;--&lt;845.0,171.0&gt;&gt;
+
+* u9AEE (U+9AEE): L&lt;&lt;655.0,125.0&gt;--&lt;301.0,126.0&gt;&gt;
 
 * u9B3B (U+9B3B): L&lt;&lt;357.0,674.0&gt;--&lt;356.0,796.0&gt;&gt;
 
