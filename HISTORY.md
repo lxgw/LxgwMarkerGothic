@@ -1,5 +1,11 @@
 # 版本更新记录
 
+## [v1.016] - 2026-12-19
+
+- 调整汉字：丟續纏躔。
+
+---
+
 ## [v1.015] - 2026-12-14
 
 - 继续调整 [GB/T 12345-1990](https://github.com/NightFurySL2001/CJK-character-count/blob/master/cjk-tables/gb12345-han.txt) 范围内的繁体字形写法：槍滄籩衆誕貪賊鈞錐驟鰨鰷鷦黷
