@@ -70,7 +70,8 @@ An open-source Chinese font derived from Tanugo. 一款由 Tanugo 衍生的开�
 >
 > 前者适合与原始日文字体混排，后者适合大段中文排版，请按需选择。
 
-2. 进入 [猫啃网](https://www.maoken.com/freefonts/9523.html)、[字加](https://www.zijia.com.cn/6530.html) 进行下载。GitHub 项目更新后，会联系相关负责人进行更新，更新会稍晚些。 **注意：** 其它收录免费商用字体的网站上可能也收录了本字体，但可能不是最新版。 
+2. 进入 [猫啃网](https://www.maoken.com/freefonts/9523.html)、[字加](https://www.zijia.com.cn/6530.html) 进行下载。GitHub 项目更新后，会联系相关负责人进行更新，更新会稍晚些。 **注意**：其它收录免费商用字体的网站上可能也收录了本字体，但可能不是最新版。
+3. 中国大陆用户可进入教育网联合镜像站（[兰州大学源](https://mirrors.cernet.edu.cn/font/%E9%9C%9E%E9%B9%9C%E5%AD%97%E4%BD%93)）选择下载。**注意**：该站点擅自将本字体易名为「霞鹜马克手写体」，并将本字体的中文名称「霞鹜漫黑」张冠李戴到 [LXGW Bright](https://github.com/lxgw/LxgwBright) 上，下载前请留意。
 
 ### ⅱ. 从源代码生成
 
